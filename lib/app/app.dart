@@ -28,7 +28,6 @@ class _StreaxAppState extends State<StreaxApp> {
       debugShowCheckedModeBanner: false,
       theme: StreaxTheme.light(),
       darkTheme: StreaxTheme.dark(),
-      themeMode: ThemeMode.system,
       routerConfig: _router,
     );
   }
