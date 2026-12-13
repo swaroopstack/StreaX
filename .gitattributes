@@ -1,0 +1,36 @@
+# Normalise line endings in the repository; check out platform-native on Windows.
+* text=auto
+
+# Source and docs use LF.
+*.dart       text eol=lf
+*.yaml       text eol=lf
+*.yml        text eol=lf
+*.json       text eol=lf
+*.md         text eol=lf
+*.sql        text eol=lf
+*.gradle     text eol=lf
+*.kts        text eol=lf
+*.properties text eol=lf
+
+# Windows launchers keep CRLF.
+*.bat        text eol=crlf
+*.cmd        text eol=crlf
+*.ps1        text eol=crlf
+
+# Binary assets — never diffed or converted.
+*.png        binary
+*.jpg        binary
+*.jpeg       binary
+*.webp       binary
+*.gif        binary
+*.ico        binary
+*.ttf        binary
+*.otf        binary
+*.jar        binary
+*.keystore   binary
+*.jks        binary
+*.aab        binary
+*.apk        binary
+
+# Keep language stats honest.
+docs/** linguist-documentation
